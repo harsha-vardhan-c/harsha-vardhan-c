@@ -1,51 +1,33 @@
-# Hi, I'm Harshavardhan C 👋
+# Hi, I'm Harshavardhan C
 
-### Data Analyst | SQL · Power BI · Python · Excel
+### AI/ML · Generative AI · Data Analytics
 
 📍 Bengaluru, India
 
----
-
 ## About Me
 
-Computer Science Engineering graduate focused on **Data Analytics
-and Business Intelligence**.
+Computer Science Engineering graduate with a foundation in Data Analytics and a focus on Artificial Intelligence, Machine Learning, and Generative AI.
 
-- 🎯 Seeking entry-level Data Analyst opportunities
-- 📊 Interested in data analysis and visualization
-- 🛠️ Building practical analytics projects
-- 📚 Currently learning Data Science & AI
-
----
+I enjoy working with data, exploring AI technologies, and building practical intelligent applications. Open to entry-level opportunities in AI/ML, Generative AI, Data Science, and Data Analytics.
 
 ## Technical Skills
 
 | Category | Tools & Technologies |
 |---|---|
-| **Database** | SQL · MySQL |
-| **Data Analysis** | Python · Pandas · NumPy · Excel |
-| **Business Intelligence** | Power BI · DAX · Power Query |
-| **Tools** | Git · GitHub · Jupyter · VS Code |
+| Programming & Databases | Python · SQL · MySQL |
+| Machine Learning | Scikit-learn · Feature Engineering · Model Evaluation |
+| Generative AI | LLMs · RAG · LangChain · LangGraph |
+| Data Analytics | Pandas · NumPy · Power BI · Excel |
+| Development Tools | Git · GitHub · Streamlit · Jupyter |
 
----
+## Projects
 
-## Featured Projects
-
-| Project | Tools | Description |
-|---|---|---|
-| **Blinkit Sales Analytics** | SQL · Python · Excel · Power BI | Sales analysis, data cleaning and interactive dashboard |
-| **Virat Kohli Career Analytics** | Power BI · DAX | Career statistics and year-wise performance analysis |
-
----
-
-## Currently
-
-- 🔍 Improving SQL & Power BI
-- 🐍 Practicing Python for Data Analysis
-- 📊 Building Data Analytics projects
-- 🤖 Learning Data Science & AI
-
----
+| Project | Description |
+|---|---|
+| [AgriFuture](https://github.com/harsha-vardhan-c/agrifuture) | Machine learning-based crop price forecasting for Karnataka |
+| Agentic RAG *(in progress)* | Retrieval-augmented generation with dynamic routing and relevance grading |
+| [NEXA AI](https://github.com/harsha-vardhan-c/nexa-ai-chatbot) | Conversational AI application using LangChain, Groq and Streamlit |
+| [Customer Churn & Retention Analysis](https://github.com/harsha-vardhan-c/customer-churn-retention-analysis) | Customer purchasing behavior and retention analysis using Python, SQL and Power BI |
 
 ## Connect With Me
 
