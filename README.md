@@ -5,7 +5,7 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=19&amp;pause=1300&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=560&amp;lines=Machine+Learning;Generative+AI+%26+LLM+Applications;Retrieval-Augmented+Generation;Build.+Evaluate.+Improve." alt="Machine Learning, Generative AI, RAG" /></a>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshavardhan-c-880479357/)
-[![Portfolio repository](https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harsha-vardhan-c/portfolio)
+[![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=vercel&logoColor=white)](https://harshavardhan-portfolio-rho.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshavardhan72017@gmail.com)
 
 </div>
