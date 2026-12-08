@@ -1,74 +1,89 @@
 <div align="center">
 
-# Harshavardhan C
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,50:164e63,100:2563eb&amp;height=210&amp;section=header&amp;text=Harshavardhan%20C&amp;fontSize=44&amp;fontColor=ffffff&amp;fontAlignY=37&amp;desc=AI%20%2F%20ML%20%20%7C%20%20Generative%20AI&amp;descAlignY=60&amp;descSize=18" alt="Harshavardhan C — AI/ML and Generative AI" />
 
-**AI/ML & Generative AI | Computer Science Graduate**
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=19&amp;pause=1300&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=560&amp;lines=Machine+Learning;Generative+AI+%26+LLM+Applications;Retrieval-Augmented+Generation;Build.+Evaluate.+Improve." alt="Machine Learning, Generative AI, RAG" /></a>
 
-Building practical machine learning and evidence-grounded AI applications.
-
-Bengaluru, India
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshavardhan-c-880479357/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Repository-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/harsha-vardhan-c/portfolio)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:harshavardhan72017@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshavardhan-c-880479357/)
+[![Portfolio repository](https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harsha-vardhan-c/portfolio)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshavardhan72017@gmail.com)
 
 </div>
 
----
+## 💫 About Me
 
-## About me
+Computer Science Engineering graduate based in Bengaluru, India, with a foundation in data analytics and a focus on **AI/ML and Generative AI**.
 
-I'm a Computer Science Engineering graduate with a foundation in data analytics and a growing focus on machine learning, LLM applications and retrieval-augmented generation (RAG).
+- Building practical ML and evidence-grounded LLM applications.
+- Exploring LangChain, LangGraph, tool calling and RAG evaluation.
+- Open to entry-level AI/ML, Generative AI, Data Science and Data Analytics roles.
 
-- Building and evaluating end-to-end AI applications using Python.
-- Exploring LangChain, LangGraph and agentic AI workflows.
-- Open to entry-level AI/ML, Generative AI and Data Science opportunities.
+## 💻 Tech Stack
 
-## Featured projects
+<div align="center">
 
-| Project | What it does | Explore |
-| --- | --- | --- |
-| **AgriFuture** · Machine Learning | District-level vegetable wholesale price forecasting for Karnataka, using historical market data, ML and baseline comparisons. | [Code](https://github.com/harsha-vardhan-c/agrifuture) · [Demo](https://agrifuture-u8ju.onrender.com) |
-| **PaperPilot** · Generative AI / RAG | Research PDF exploration using vector and hybrid retrieval, page-level evidence references and citation validation. | [Code](https://github.com/harsha-vardhan-c/paperpilot) · [Demo](https://paperpilot-vnofiwppftazu79yndqpqc.streamlit.app/) |
+**Programming & Data**
 
-**AgriFuture:** 13,552 cleaned data rows; 26.19% pooled held-out WAPE across 1,808 forecast comparisons.
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
-**PaperPilot:** 26 core tests passed in the documented application-code CI run. A formal retrieval accuracy benchmark is pending.
+**Machine Learning & Generative AI**
 
-## Technical toolkit
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-334155?style=for-the-badge)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-334155?style=for-the-badge)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 
-**Programming & data**
+**Application & Analytics Tools**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
 
-**Machine learning & Generative AI**
+</div>
 
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-334155?style=flat-square)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-334155?style=flat-square)
-![Groq](https://img.shields.io/badge/Groq-334155?style=flat-square)
+## 🚀 Featured Projects
 
-**Application & analytics tools**
+| 🌱 AgriFuture | 📚 PaperPilot |
+| :--- | :--- |
+| **Machine Learning · Forecasting** | **Generative AI · Hybrid RAG** |
+| District-level vegetable wholesale price forecasting for Karnataka using historical market data, ML and baseline comparisons. | Research PDF exploration with vector and hybrid retrieval, page-level references and citation validation. |
+| 13,552 cleaned data rows; 26.19% pooled held-out WAPE across 1,808 comparisons. | 26 core tests passed in the documented application-code CI run; formal retrieval benchmark pending. |
+| [![Source](https://img.shields.io/badge/Source-181717?style=flat-square&logo=github)](https://github.com/harsha-vardhan-c/agrifuture) [![Demo](https://img.shields.io/badge/Live_Demo-2563EB?style=flat-square)](https://agrifuture-u8ju.onrender.com) | [![Source](https://img.shields.io/badge/Source-181717?style=flat-square&logo=github)](https://github.com/harsha-vardhan-c/paperpilot) [![Demo](https://img.shields.io/badge/Live_Demo-2563EB?style=flat-square)](https://paperpilot-vnofiwppftazu79yndqpqc.streamlit.app/) |
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
+## 📊 GitHub Stats
 
-## Currently learning
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=harsha-vardhan-c&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true" alt="GitHub statistics" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harsha-vardhan-c&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true" alt="Repository language distribution" />
+
+<img width="75%" src="https://streak-stats.demolab.com/?user=harsha-vardhan-c&amp;theme=github-dark-blue&amp;hide_border=true" alt="GitHub contribution streak" />
+
+</div>
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=harsha-vardhan-c&amp;theme=github-compact&amp;hide_border=true&amp;area=true" alt="GitHub contribution activity graph" />
+
+</div>
+
+## 📖 Currently Learning
 
 LLM fundamentals · LangChain · LangGraph · Tool calling · RAG evaluation
-
----
 
 <div align="center">
 
 **Build. Evaluate. Improve.**
 
-[LinkedIn](https://www.linkedin.com/in/harshavardhan-c-880479357/) · [GitHub repositories](https://github.com/harsha-vardhan-c?tab=repositories)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,50:164e63,100:2563eb&amp;height=100&amp;section=footer" alt="" />
 
 </div>
