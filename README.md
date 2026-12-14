@@ -15,8 +15,8 @@
 Computer Science Engineering graduate based in Bengaluru, India, with a foundation in data analytics and a focus on **AI/ML and Generative AI**.
 
 - Building practical ML and evidence-grounded LLM applications.
-- Exploring LangChain, LangGraph, tool calling and RAG evaluation.
-- Open to entry-level AI/ML, Generative AI, Data Science and Data Analytics roles.
+- Expanding into **Agentic AI engineering**: AI agents, LangGraph, tool calling, Model Context Protocol (MCP), Hugging Face Transformers, Docker and LLM evaluation.
+- Open to entry-level AI Engineer, Generative AI Engineer, Agentic AI and Data Science roles.
 
 ## 💻 Tech Stack
 
@@ -78,7 +78,11 @@ Computer Science Engineering graduate based in Bengaluru, India, with a foundati
 
 ## 📖 Currently Learning
 
-LLM fundamentals · LangChain · LangGraph · Tool calling · RAG evaluation
+**Agentic AI:** AI Agents · LangGraph · Tool Calling / Function Calling · Model Context Protocol (MCP) · Structured Outputs
+
+**AI Engineering:** Hugging Face Transformers · Docker · REST API Integration · Pydantic
+
+**LLM Reliability:** LLM Evaluation · LangSmith / Observability · Guardrails
 
 <div align="center">
 
