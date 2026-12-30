@@ -1,8 +1,8 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,50:164e63,100:2563eb&amp;height=210&amp;section=header&amp;text=Harshavardhan%20C&amp;fontSize=44&amp;fontColor=ffffff&amp;fontAlignY=37&amp;desc=AI%20%2F%20ML%20%20%7C%20%20Generative%20AI&amp;descAlignY=60&amp;descSize=18" alt="Harshavardhan C — AI/ML and Generative AI" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,50:164e63,100:2563eb&amp;height=210&amp;section=header&amp;text=Harshavardhan%20C&amp;fontSize=44&amp;fontColor=ffffff&amp;fontAlignY=37&amp;desc=Agentic%20AI%20%7C%20Generative%20AI%20%7C%20Machine%20Learning&amp;descAlignY=60&amp;descSize=17" alt="Harshavardhan C — Agentic AI, Generative AI and Machine Learning" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=19&amp;pause=1300&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=560&amp;lines=Machine+Learning;Generative+AI+%26+LLM+Applications;Retrieval-Augmented+Generation;Build.+Evaluate.+Improve." alt="Machine Learning, Generative AI, RAG" /></a>
+**Computer Science Engineering graduate · Bengaluru, India · Open to work**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshavardhan-c-880479357/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=vercel&logoColor=white)](https://harshavardhan-portfolio-rho.vercel.app/)
@@ -10,84 +10,75 @@
 
 </div>
 
-## 💫 About Me
+## About me
 
-Computer Science Engineering graduate based in Bengaluru, India, with a foundation in data analytics and a focus on **AI/ML and Generative AI**.
+I build AI applications that connect language models, tools and data to solve practical problems. My portfolio spans governed AI agents, evidence-grounded RAG and machine learning forecasting, from implementation and evaluation to cloud deployment.
 
-- Building practical ML and evidence-grounded LLM applications.
-- Expanding into **Agentic AI engineering**: AI agents, LangGraph, tool calling, Model Context Protocol (MCP), Hugging Face Transformers, Docker and LLM evaluation.
-- Open to entry-level AI Engineer, Generative AI Engineer, Agentic AI and Data Science roles.
+- Completed a **Data Science & AI internship at BDreamz Global Solutions Pvt. Ltd. (June–December 2026)**.
+- Hands-on project experience with Gemini and Groq APIs, LangGraph workflows, MCP tool servers, hybrid retrieval, FastAPI and Docker.
+- Seeking entry-level **AI Engineer, Agentic AI Engineer, Generative AI Engineer, AI/ML Engineer and Data Science** opportunities.
 
-## 💻 Tech Stack
+## Featured projects
 
-<div align="center">
+### 1. AgentGuard AI — Governed IT Service Desk Agent
 
-**Programming & Data**
+An LLM-powered service desk that converts employee requests into simulated support tickets and access changes. A policy layer validates proposed actions, and a human manager must approve sensitive operations before execution.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+- Gemini function calling, seven MCP tools, LangGraph human-in-the-loop workflows, role-based access and audit traces.
+- **55/60 (91.7%)** exact-case accuracy on the initial live evaluation; all five failed cases passed targeted retests. The full suite has not been rerun after fixes.
+- 46 documented local regression tests; Docker deployment on Render with a password-free fictional demo.
 
-**Machine Learning & Generative AI**
+**Stack:** Python · Gemini · LangGraph · MCP · FastAPI · Pydantic · SQLite · React · TypeScript · Docker
 
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-334155?style=for-the-badge)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-334155?style=for-the-badge)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+[![Source](https://img.shields.io/badge/Source-181717?style=flat-square&logo=github)](https://github.com/harsha-vardhan-c/AgentGuard-AI) [![Live Demo](https://img.shields.io/badge/Live_Demo-2563EB?style=flat-square)](https://agentguard-ai-vddc.onrender.com) [Evaluation report](https://github.com/harsha-vardhan-c/AgentGuard-AI/blob/main/docs/ROBUSTNESS_RESULTS.md)
 
-**Application & Analytics Tools**
+### 2. PaperPilot — Research Intelligence with RAG
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
+Research PDF assistant with evidence-grounded answers, paper summaries and comparisons, using vector and lexical search.
 
-</div>
+- BGE embeddings, ChromaDB, BM25, Reciprocal Rank Fusion (RRF) and page-aware citation validation.
+- 26 core tests passed in the documented application-code CI run. A formal retrieval benchmark remains pending.
 
-## 🚀 Featured Projects
+**Stack:** Python · Groq · Sentence Transformers · ChromaDB · BM25 · PyMuPDF · Streamlit
 
-| 🌱 AgriFuture | 📚 PaperPilot |
+[![Source](https://img.shields.io/badge/Source-181717?style=flat-square&logo=github)](https://github.com/harsha-vardhan-c/paperpilot) [![Live Demo](https://img.shields.io/badge/Live_Demo-2563EB?style=flat-square)](https://paperpilot-vnofiwppftazu79yndqpqc.streamlit.app/)
+
+### 3. AgriFuture — ML-Based Crop Price Forecasting
+
+District-level monthly vegetable wholesale price forecasts for Karnataka, using historical agricultural market data and validation-selected forecasting methods.
+
+- 13,552 cleaned historical records; HistGradientBoostingRegressor evaluated against last-price and seasonal baselines.
+- **26.19% pooled held-out WAPE** across 1,808 crop–district–horizon comparisons.
+
+**Stack:** Python · scikit-learn · Pandas · NumPy · FastAPI · React · Render
+
+[![Source](https://img.shields.io/badge/Source-181717?style=flat-square&logo=github)](https://github.com/harsha-vardhan-c/agrifuture) [![Live Demo](https://img.shields.io/badge/Live_Demo-2563EB?style=flat-square)](https://agrifuture-u8ju.onrender.com)
+
+> Portfolio demonstrations use free hosting and may need time to wake up. PaperPilot may require sign-in; use public PDFs only. AgentGuard uses fictional data, not real company infrastructure.
+
+## Technical skills
+
+| Area | Technologies and concepts |
 | :--- | :--- |
-| **Machine Learning · Forecasting** | **Generative AI · Hybrid RAG** |
-| District-level vegetable wholesale price forecasting for Karnataka using historical market data, ML and baseline comparisons. | Research PDF exploration with vector and hybrid retrieval, page-level references and citation validation. |
-| 13,552 cleaned data rows; 26.19% pooled held-out WAPE across 1,808 comparisons. | 26 core tests passed in the documented application-code CI run; formal retrieval benchmark pending. |
-| [![Source](https://img.shields.io/badge/Source-181717?style=flat-square&logo=github)](https://github.com/harsha-vardhan-c/agrifuture) [![Demo](https://img.shields.io/badge/Live_Demo-2563EB?style=flat-square)](https://agrifuture-u8ju.onrender.com) | [![Source](https://img.shields.io/badge/Source-181717?style=flat-square&logo=github)](https://github.com/harsha-vardhan-c/paperpilot) [![Demo](https://img.shields.io/badge/Live_Demo-2563EB?style=flat-square)](https://paperpilot-vnofiwppftazu79yndqpqc.streamlit.app/) |
+| **Programming & data** | Python, SQL, MySQL, SQLite, Pandas, NumPy |
+| **Agentic AI** | AI agents, Gemini API, function calling, LangGraph, MCP, structured outputs, human approvals, workflow state |
+| **LLMs & RAG** | Groq API, prompt engineering, embeddings, Sentence Transformers, BGE, ChromaDB, BM25, hybrid retrieval, RRF, citation validation |
+| **Machine learning** | scikit-learn, EDA, feature engineering, regression, classification, forecasting, model evaluation |
+| **Backend & frontend** | FastAPI, REST APIs, Pydantic, JWT, React, TypeScript, Streamlit |
+| **Reliability & deployment** | Guardrails, policy validation, audit logs, LLM evaluations, unittest, pytest, Git, GitHub Actions, Docker, Render, Streamlit Community Cloud |
+| **Analytics** | Power BI, DAX, Power Query, Excel |
 
-## 📊 GitHub Stats
+## Currently deepening
+
+Production AI system design, advanced agent evaluation, observability, Hugging Face Transformers and scalable deployment.
+
+## GitHub activity
 
 <div align="center">
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=harsha-vardhan-c&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true" alt="GitHub statistics" />
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harsha-vardhan-c&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true" alt="Repository language distribution" />
 
-<img width="75%" src="https://streak-stats.demolab.com/?user=harsha-vardhan-c&amp;theme=github-dark-blue&amp;hide_border=true" alt="GitHub contribution streak" />
-
-</div>
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=harsha-vardhan-c&amp;theme=github-compact&amp;hide_border=true&amp;area=true" alt="GitHub contribution activity graph" />
-
-</div>
-
-## 📖 Currently Learning
-
-**Agentic AI:** AI Agents · LangGraph · Tool Calling / Function Calling · Model Context Protocol (MCP) · Structured Outputs
-
-**AI Engineering:** Hugging Face Transformers · Docker · REST API Integration · Pydantic
-
-**LLM Reliability:** LLM Evaluation · LangSmith / Observability · Guardrails
-
-<div align="center">
-
-**Build. Evaluate. Improve.**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,50:164e63,100:2563eb&amp;height=100&amp;section=footer" alt="" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=harsha-vardhan-c&amp;theme=github-compact&amp;hide_border=true&amp;area=true" alt="GitHub contribution activity graph" />
 
 </div>
